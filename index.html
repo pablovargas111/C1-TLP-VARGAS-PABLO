@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>USM Events - Portada</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-50 flex flex-col min-h-screen">
+    <header class="bg-blue-900 text-white shadow-md">
+      <nav
+        class="mx-auto px-4 py-4 flex flex-col lg:flex-row justify-between items-center gap-4 lg:gap-0"
+      >
+        <a
+          href="index.html"
+          class="text-2xl font-bold tracking-wider text-yellow-400"
+        >
+          USM Events
+        </a>
+
+        <ul
+          class="flex flex-col md:flex-row w-full lg:w-auto bg-blue-800 lg:bg-transparent rounded-lg p-4 lg:p-0 space-y-3 md:space-y-0 md:space-x-8 text-center text-lg font-medium"
+        >
+          <li>
+            <a
+              href="index.html"
+              class="text-yellow-400 border-b-2 border-yellow-400 pb-1"
+              >Inicio</a
+            >
+          </li>
+          <li>
+            <a href="eventos.html" class="hover:text-yellow-400 transition"
+              >Eventos</a
+            >
+          </li>
+          <li>
+            <a href="comunidad.html" class="hover:text-yellow-400 transition"
+              >Comunidad</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="flex-grow bg-gray-50">
+      <section
+        class="mx-auto px-4 py-12 md:py-20 flex flex-col md:flex-row items-center gap-10"
+      >
+        <div class="md:w-1/2 space-y-6 text-center md:text-left">
+          <span
+            class="bg-yellow-400 text-blue-900 text-sm font-bold px-3 py-1 rounded-full uppercase tracking-wide shadow-sm"
+          >
+            Evento Destacado
+          </span>
+          <h1
+            class="text-4xl md:text-6xl font-extrabold text-gray-900 leading-tight"
+          >
+            Feria Tecnológica USM 2026
+          </h1>
+          <p class="text-lg text-gray-600 leading-relaxed">
+            Descubre las últimas innovaciones en robótica, inteligencia
+            artificial y desarrollo de software creadas por estudiantes y
+            empresas líderes del sector. ¡No te quedes fuera del evento
+            tecnológico del año!
+          </p>
+          <div
+            class="flex flex-col sm:flex-row justify-center md:justify-start space-y-3 sm:space-y-0 sm:space-x-4 pt-4"
+          >
+            <a
+              href="eventos.html"
+              class="bg-blue-900 text-white text-center px-6 py-3 rounded-lg font-semibold hover:bg-blue-800 transition shadow-lg"
+            >
+              Ver detalles
+            </a>
+            <a
+              href="eventos.html"
+              class="border-2 border-blue-900 text-blue-900 text-center px-6 py-3 rounded-lg font-semibold hover:bg-blue-50 transition"
+            >
+              Explorar más eventos
+            </a>
+          </div>
+        </div>
+
+        <div class="md:w-1/2 w-full">
+          <img
+            src="imagenes/feria-tech.png"
+            alt="Feria Tecnológica USM"
+            class="rounded-2xl shadow-2xl object-cover h-80 md:h-96 w-full hover:scale-[1.02] transition-transform duration-300"
+          />
+        </div>
+      </section>
+
+      <section class="bg-white py-12 border-t border-gray-200">
+        <div class="mx-auto px-4">
+          <h2
+            class="text-2xl font-bold text-gray-800 mb-8 border-l-4 border-yellow-400 pl-3"
+          >
+            Próximamente en USM Events
+          </h2>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div
+              class="bg-gray-50 rounded-xl p-5 flex items-center space-x-4 shadow-sm border border-gray-100 hover:shadow-md transition"
+            >
+              <div
+                class="bg-blue-100 p-3 rounded-full text-blue-900 flex-shrink-0 text-xl leading-none"
+              >
+                ☁️
+              </div>
+              <div>
+                <h3 class="font-bold text-gray-800 leading-tight">
+                  Charla: Cloud Computing
+                </h3>
+                <p class="text-sm text-gray-500 mt-1">
+                  20 de Abril • Sala H102
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="bg-gray-50 rounded-xl p-5 flex items-center space-x-4 shadow-sm border border-gray-100 hover:shadow-md transition"
+            >
+              <div
+                class="bg-green-100 p-3 rounded-full text-green-900 flex-shrink-0 text-xl leading-none"
+              >
+                🎮
+              </div>
+              <div>
+                <h3 class="font-bold text-gray-800 leading-tight">
+                  Torneo de Counter-Strike 2
+                </h3>
+                <p class="text-sm text-gray-500 mt-1">
+                  25 de Abril • Lab Computación
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="bg-gray-50 rounded-xl p-5 flex items-center space-x-4 shadow-sm border border-gray-100 hover:shadow-md transition"
+            >
+              <div
+                class="bg-purple-100 p-3 rounded-full text-purple-900 flex-shrink-0 text-xl leading-none"
+              >
+                🎸
+              </div>
+              <div>
+                <h3 class="font-bold text-gray-800 leading-tight">
+                  Concierto Bandas USM
+                </h3>
+                <p class="text-sm text-gray-500 mt-1">
+                  2 de Mayo • Canchas de Futbol
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer
+      class="bg-blue-900 text-blue-100 py-8 border-t border-blue-800 mt-auto"
+    >
+      <div
+        class="mx-auto px-4 flex flex-col lg:flex-row justify-between items-center text-center lg:text-left"
+      >
+        <div class="mb-6 lg:mb-0">
+          <p class="text-white font-bold text-xl mb-2">Pablo Vargas</p>
+          <p class="text-sm italic">Ingeniería Informatica</p>
+          <p class="text-sm italic">Taller de Programación</p>
+        </div>
+        <div class="lg:block">
+          <img src="imagenes/usm.png" alt="Logo USM" class="h-16" />
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
